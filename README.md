@@ -1,26 +1,21 @@
-<div align="center">
-
-<img src="./assets/banner.svg" alt="Bhupendra Kumar — Software Engineer, Full Stack Developer, AI/ML Builder" width="100%" />
-
-<br />
+# Hi 👋, I'm Bhupendra Kumar
 
 <a href="https://github.com/Bhupendrakumar20">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+intelligent+products+end+to+end;Full+Stack+Engineering+%7C+AI%2FML+%7C+Real-Time+Systems;B.Tech+CSE+%7C+Open+Source+Contributor+%7C+Product+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=38BDF8&vCenter=true&width=640&height=32&lines=Software+Engineer+%26+Full+Stack+Developer;Building+AI-Powered+Products+End+to+End;B.Tech+CSE+%7C+Open+Source+Contributor" alt="Typing SVG" />
 </a>
 
-<br />
+I'm passionate about building scalable web applications, AI-powered products, and real-time systems.<br />
+I love turning ideas into clean, reliable software and contributing to open source.
 
-<p align="center">
+<p>
   <a href="mailto:errorbhupendra481@gmail.com">
-    <img src="https://img.shields.io/badge/Email-errorbhupendra481%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161b22" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-errorbhupendra481%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
   <a href="https://github.com/Bhupendrakumar20">
-    <img src="https://img.shields.io/badge/GitHub-Bhupendrakumar20-0d1117?style=for-the-badge&logo=github&logoColor=f0f6fc&labelColor=161b22" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Bhupendrakumar20-161b22?style=flat-square&logo=github&logoColor=f0f6fc" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Bhupendrakumar20&label=Profile+Views&color=38bdf8&style=for-the-badge&labelColor=161b22" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Bhupendrakumar20&label=Profile+views&color=38bdf8&style=flat-square" alt="Profile views" />
 </p>
-
-</div>
 
 ---
 
