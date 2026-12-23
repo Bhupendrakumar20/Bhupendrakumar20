@@ -78,7 +78,7 @@ def fetch_stats() -> dict[str, int]:
 
 
 def render_svg(stats: dict[str, int]) -> str:
-    updated = datetime.now(timezone.utc).strftime("%b %Y")
+    updated = datetime.now(timezone.utc).strftime("%b %d, %Y")
     # Progress arc out of 277px circumference (scales smoothly toward 100 PRs)
     circumference = 277
     ratio = min(max(stats["prs"] / 100.0, 0.08), 1.0)
