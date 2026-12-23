@@ -25,7 +25,7 @@ I love turning ideas into clean, reliable software and contributing to open sour
 
 I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **Indian Institute of Information Technology, Surat**, focused on taking ideas from architecture to deployed products. I work across **full-stack web development**, **backend APIs**, **real-time collaboration systems**, and **applied AI/ML** — and I actively contribute to open source.
 
-- **Education:** B.Tech in Computer Science & Engineering, Indian Institute of Information Technology, Surat
+- **Education:** B.Tech, Computer Science & Engineering — *Indian Institute of Information Technology, Surat*
 - **Core Interests:** Scalable Software Engineering · Applied AI/ML · Backend Systems · Developer Tools · Startups
 - **Open Source:** 35+ Pull Requests across 15+ repositories · GSSoC Extended '24 & Hacktoberfest '24
 - **Reach me:** [errorbhupendra481@gmail.com](mailto:errorbhupendra481@gmail.com)
