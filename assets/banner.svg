@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Bhupendra Kumar — Software Engineer, Full Stack Developer, AI/ML Enthusiast">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Top accent bar -->
+  <rect x="64" y="54" width="72" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Decorative terminal/node motif on the right -->
+  <g transform="translate(835, 62)" opacity="0.95">
+    <rect width="300" height="196" rx="12" fill="#0d1117" fill-opacity="0.82" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="22" cy="20" r="5" fill="#f87171"/>
+    <circle cx="40" cy="20" r="5" fill="#fbbf24"/>
+    <circle cx="58" cy="20" r="5" fill="#34d399"/>
+    <line x1="0" y1="38" x2="300" y2="38" stroke="#21262d" stroke-width="1"/>
+    <text x="20" y="64" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#7ee787">const</text>
+    <text x="64" y="64" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e6edf3">engineer = {</text>
+    <text x="34" y="88" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#79c0ff">focus:</text>
+    <text x="90" y="88" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#a5d6ff">"Full Stack &amp; AI"</text>
+    <text x="228" y="88" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e6edf3">,</text>
+    <text x="34" y="112" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#79c0ff">school:</text>
+    <text x="98" y="112" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#a5d6ff">"IIIT Surat"</text>
+    <text x="196" y="112" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e6edf3">,</text>
+    <text x="34" y="136" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#79c0ff">oss:</text>
+    <text x="74" y="136" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#f2cc60">"35+ PRs"</text>
+    <text x="148" y="136" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e6edf3">,</text>
+    <text x="34" y="160" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#79c0ff">wins:</text>
+    <text x="82" y="160" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#f2cc60">"3x Hackathon"</text>
+    <text x="20" y="182" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e6edf3">};</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="64" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#f0f6fc" letter-spacing="-1">
+    Bhupendra Kumar
+  </text>
+
+  <!-- Subtitle -->
+  <text x="64" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="url(#accent)">
+    Software Engineer  ·  Full Stack Developer  ·  AI/ML Builder
+  </text>
+
+  <!-- Tagline -->
+  <text x="64" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">
+    Building intelligent products at the intersection of software engineering,
+  </text>
+  <text x="64" y="234" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">
+    AI systems, and real-world problem solving.
+  </text>
+
+  <!-- Pills -->
+  <g transform="translate(64, 256)">
+    <rect x="0" y="0" width="118" height="28" rx="14" fill="#161b22" stroke="#30363d"/>
+    <text x="59" y="18.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#c9d1d9">B.Tech CSE</text>
+
+    <rect x="128" y="0" width="112" height="28" rx="14" fill="#161b22" stroke="#30363d"/>
+    <text x="184" y="18.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#38bdf8">IIIT Surat</text>
+
+    <rect x="250" y="0" width="144" height="28" rx="14" fill="#161b22" stroke="#30363d"/>
+    <text x="322" y="18.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#34d399">GDG Lead · OSS</text>
+  </g>
+</svg>
