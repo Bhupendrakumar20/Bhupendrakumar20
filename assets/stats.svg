@@ -39,7 +39,7 @@
 
     <circle cx="32" cy="168" r="4" fill="#f2cc60"/>
     <text x="46" y="172.5" font-weight="600" fill="#c9d1d9">Commits (last year)</text>
-    <text x="280" y="172.5" font-weight="700" fill="#f0f6fc" text-anchor="end">23</text>
+    <text x="280" y="172.5" font-weight="700" fill="#f0f6fc" text-anchor="end">27</text>
   </g>
 
   <!-- Right Metric Ring -->
@@ -51,6 +51,6 @@
   </g>
 
   <text x="475" y="182" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" fill="#6e7681">
-    Auto-updated · Dec 2026
+    Auto-updated · Dec 23, 2026
   </text>
 </svg>
