@@ -25,36 +25,32 @@
 
   <!-- Stats Rows -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
-    <!-- Row 1: Total PRs -->
     <circle cx="32" cy="78" r="4" fill="#34d399"/>
     <text x="46" y="82.5" font-weight="600" fill="#c9d1d9">Total Pull Requests</text>
     <text x="280" y="82.5" font-weight="700" fill="#f0f6fc" text-anchor="end">49</text>
 
-    <!-- Row 2: Total Issues -->
     <circle cx="32" cy="108" r="4" fill="#38bdf8"/>
     <text x="46" y="112.5" font-weight="600" fill="#c9d1d9">Total Issues</text>
     <text x="280" y="112.5" font-weight="700" fill="#f0f6fc" text-anchor="end">23</text>
 
-    <!-- Row 3: Public Repos -->
     <circle cx="32" cy="138" r="4" fill="#818cf8"/>
     <text x="46" y="142.5" font-weight="600" fill="#c9d1d9">Public Repositories</text>
     <text x="280" y="142.5" font-weight="700" fill="#f0f6fc" text-anchor="end">20</text>
 
-    <!-- Row 4: Commits (last year) -->
     <circle cx="32" cy="168" r="4" fill="#f2cc60"/>
     <text x="46" y="172.5" font-weight="600" fill="#c9d1d9">Commits (last year)</text>
-    <text x="280" y="172.5" font-weight="700" fill="#f0f6fc" text-anchor="end">21</text>
+    <text x="280" y="172.5" font-weight="700" fill="#f0f6fc" text-anchor="end">23</text>
   </g>
 
   <!-- Right Metric Ring -->
   <g transform="translate(396, 108)">
     <circle r="44" fill="none" stroke="#21262d" stroke-width="6"/>
-    <circle r="44" fill="none" stroke="url(#ring)" stroke-width="6" stroke-linecap="round" stroke-dasharray="210 277" transform="rotate(-90)"/>
+    <circle r="44" fill="none" stroke="url(#ring)" stroke-width="6" stroke-linecap="round" stroke-dasharray="136 277" transform="rotate(-90)"/>
     <text y="-2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#f0f6fc">49</text>
     <text y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#8b949e">PRs</text>
   </g>
 
   <text x="475" y="182" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" fill="#6e7681">
-    Snapshot · Dec 2026
+    Auto-updated · Dec 2026
   </text>
 </svg>
