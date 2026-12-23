@@ -5,7 +5,7 @@
 <br />
 
 <a href="https://github.com/Bhupendrakumar20">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+intelligent+products+end+to+end;Full+Stack+Engineering+%7C+AI%2FML+%7C+Real-Time+Systems;B.Tech+CSE+%40+IIIT+Surat+%7C+GDG+Lead+%7C+Open+Source+Contributor" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+intelligent+products+end+to+end;Full+Stack+Engineering+%7C+AI%2FML+%7C+Real-Time+Systems;B.Tech+CSE+%7C+Open+Source+Contributor+%7C+Product+Builder" alt="Typing SVG" />
 </a>
 
 <br />
@@ -28,9 +28,9 @@
 
 > **"Building intelligent products at the intersection of Software Engineering, AI, and real-world problem solving."**
 
-I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **IIIT Surat, India**, focused on taking ideas from architecture to deployed products. I work across **full-stack web development**, **backend APIs**, **real-time collaboration systems**, and **applied AI/ML** — and I actively contribute to open source.
+I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate in India, focused on taking ideas from architecture to deployed products. I work across **full-stack web development**, **backend APIs**, **real-time collaboration systems**, and **applied AI/ML** — and I actively contribute to open source.
 
-- **Education:** B.Tech in Computer Science & Engineering, Indian Institute of Information Technology, Surat
+- **Education:** B.Tech in Computer Science & Engineering
 - **Core Interests:** Scalable Software Engineering · Applied AI/ML · Backend Systems · Developer Tools · Startups
 - **Open Source:** 35+ Pull Requests across 15+ repositories · GSSoC Extended '24 & Hacktoberfest '24
 - **Reach me:** [errorbhupendra481@gmail.com](mailto:errorbhupendra481@gmail.com)
@@ -98,14 +98,14 @@ I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **III
 | **LocalCraft Connect** | Artisan-to-community marketplace connecting local creators with buyers, powered by AI workflows and Firebase authentication/data. | `Next.js` `TypeScript` `Firebase` `Genkit` `Tailwind` | [Repo](https://github.com/Bhupendrakumar20/LocalCraft_new) |
 | **AI Interview Socket Server** | Real-time Socket.io backend powering collaborative DSA interview rooms with WebSocket + Vercel-compatible HTTP polling fallback. | `Node.js` `Express` `Socket.io` `Firebase Admin` | [Repo](https://github.com/Bhupendrakumar20/socket-server-vercel) |
 | **Room Allocation System** | Web application automating hostel room allocation based on group gender constraints and room capacity, with CSV upload and downloadable reports. | `Python` `Flask` `HTML/CSS` `CSV` | [Repo](https://github.com/Bhupendrakumar20/room_allocations) |
-| **IIIT Surat Web Frontend** | Frontend development & contributions for the official IIIT Surat institutional website. | `React.js` `JavaScript` `Tailwind CSS` | [Repo](https://github.com/Bhupendrakumar20/IIIT-Surat-Web-Frontend) |
+| **Institutional Web Frontend** | Frontend development & contributions for an official university website. | `React.js` `JavaScript` `Tailwind CSS` | [Repo](https://github.com/Bhupendrakumar20/IIIT-Surat-Web-Frontend) |
 | **QuixBugs Refactoring** | Program repair and debugging benchmark exploration in Python based on the Quixey Challenge. | `Python` `Testing` `Debugging` | [Repo](https://github.com/Bhupendrakumar20/Code-Refactoring-QuixBugs) |
 
 #### Additional Flagship Builds *(Private / Team / External)*
 
 - **Prepbeam** — AI-powered interview preparation, coding assessment, and recruitment platform combining WebRTC video interviews, Socket.io collaboration, sandboxed code execution, and AI feedback.
 - **VistaVoyage** — AI-powered travel & tourism marketplace unifying accommodation, transport, vendor management, recommendations, and Razorpay payments.
-- **IIIT Surat Placement Portal** — Institutional placement management platform streamlining student and recruiter workflows.
+- **Campus Placement Portal** — Institutional placement management platform streamlining student and recruiter workflows.
 - **Face Recognition Secure Authentication** — Biometric authentication pipeline combining CNN face recognition, liveness detection, speech recognition, and Django.
 - **Soil Classification** — Deep learning image classification pipeline using EfficientNet and DenseNet architectures on a Kaggle dataset.
 
@@ -118,7 +118,6 @@ I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **III
 | **Full Stack Engineering Intern** | Darex AI *(YC-backed startup)* | Full-stack product engineering across frontend & backend systems |
 | **Data Analytics Intern** | VI Foundation | Data analysis and insight generation |
 | **Data Analytics Intern** | IBM | Analytics workflows and structured problem solving |
-| **Lead** | Google Developer Group, IIIT Surat | Leading campus developer community, events, and initiatives |
 | **Open Source Contributor** | GSSoC Extended '24 · Hacktoberfest '24 | 35+ PRs across 15+ open-source repositories |
 | **College Ambassador** | Techfest, IIT Bombay | Campus outreach & representation |
 | **Volunteer** | Yuva Sangam Phase III | Coordination and community engagement |
@@ -131,8 +130,8 @@ I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **III
 - **3× Hackathon Winner** across competitive engineering challenges
 - **35+ Open Source Pull Requests** merged/submitted across **15+ repositories**
 - **Top 500 / 11,500 participants** at Techfest, IIT Bombay
-- **International Conference Web Team Head**, IIIT Surat
-- Recognized for contributions to the **IIIT Surat Official Website** and **IIIT Surat Placement Portal**
+- **International Conference Web Team Head**
+- Recognized for contributions to an **Official University Website** and **Campus Placement Portal**
 - Earned certifications in **AI/ML** and **open-source contribution programs**
 
 ---
@@ -141,7 +140,7 @@ I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **III
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Bhupendrakumar20&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=c9d1d9&ring_color=34d399&include_all_commits=true" alt="Bhupendra's GitHub Stats" />
+<img height="175" src="./assets/stats.svg" alt="Bhupendra's GitHub Stats" />
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhupendrakumar20&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
 
 <br /><br />
