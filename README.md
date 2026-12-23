@@ -4,8 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=38BDF8&vCenter=true&width=640&height=32&lines=Software+Engineer+%26+Full+Stack+Developer;Building+AI-Powered+Products+End+to+End;B.Tech+CSE+%7C+Open+Source+Contributor" alt="Typing SVG" />
 </a>
 
-I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **Indian Institute of Information Technology, Surat**, passionate about building scalable web applications, AI-powered products, and real-time systems. I love taking ideas from architecture to clean, deployed software across **full-stack development**, **backend APIs**, and **applied AI/ML** — and actively contributing to open source.
-
 <p>
   <a href="mailto:errorbhupendra481@gmail.com"><img src="https://img.shields.io/badge/Email-errorbhupendra481%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
   <a href="https://github.com/Bhupendrakumar20"><img src="https://img.shields.io/badge/GitHub-Bhupendrakumar20-161b22?style=flat-square&logo=github&logoColor=f0f6fc" alt="GitHub" /></a>
@@ -17,6 +15,8 @@ I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **Ind
 ### About Me
 
 > **"Building intelligent products at the intersection of Software Engineering, AI, and real-world problem solving."**
+
+I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **Indian Institute of Information Technology, Surat**, passionate about building scalable web applications, AI-powered products, and real-time systems. I love taking ideas from architecture to clean, deployed software across **full-stack development**, **backend APIs**, and **applied AI/ML** — and actively contributing to open source.
 
 - **Education:** B.Tech, Computer Science & Engineering — *Indian Institute of Information Technology, Surat*
 - **Core Interests:** Scalable Software Engineering · Applied AI/ML · Backend Systems · Developer Tools · Startups
