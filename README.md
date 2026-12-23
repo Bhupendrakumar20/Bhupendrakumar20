@@ -98,29 +98,6 @@ I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **Ind
 
 ---
 
-### Experience & Leadership
-
-| Role | Organization | Highlights |
-| :--- | :--- | :--- |
-| **Full Stack Engineering Intern** | Darex AI *(YC-backed startup)* | Full-stack product engineering across frontend & backend systems |
-| **Data Analytics Intern** | VI Foundation | Data analysis and insight generation |
-| **Data Analytics Intern** | IBM | Analytics workflows and structured problem solving |
-| **Open Source Contributor** | GSSoC Extended '24 · Hacktoberfest '24 | 35+ PRs across 15+ open-source repositories |
-| **College Ambassador** | Techfest, IIT Bombay | Campus outreach & representation |
-| **Volunteer** | Yuva Sangam Phase III | Coordination and community engagement |
-| **Graphic Designer** | Canva | Visual design and branding assets |
-
----
-
-### Achievements & Recognition
-
-- **3× Hackathon Winner** across competitive engineering challenges
-- **35+ Open Source Pull Requests** merged/submitted across **15+ repositories**
-- Recognized for contributions to an **Official University Website** and **Campus Placement Portal**
-- Earned certifications in **AI/ML** and **open-source contribution programs**
-
----
-
 ### GitHub Analytics
 
 <div align="center">
