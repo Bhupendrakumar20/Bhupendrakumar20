@@ -142,12 +142,7 @@ I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **Ind
 
 <p>Open to software engineering roles, impactful open-source collaborations, and building ambitious products.</p>
 
-<a href="mailto:errorbhupendra481@gmail.com">
-  <img src="https://img.shields.io/badge/Send_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/Bhupendrakumar20">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+<a href="mailto:errorbhupendra481@gmail.com"><img src="https://img.shields.io/badge/Send_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;<a href="https://github.com/Bhupendrakumar20"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <!-- Add your LinkedIn / X / Portfolio badges below once URLs are ready:
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
