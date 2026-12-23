@@ -8,12 +8,8 @@ I'm passionate about building scalable web applications, AI-powered products, an
 I love turning ideas into clean, reliable software and contributing to open source.
 
 <p>
-  <a href="mailto:errorbhupendra481@gmail.com">
-    <img src="https://img.shields.io/badge/Email-errorbhupendra481%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
-  <a href="https://github.com/Bhupendrakumar20">
-    <img src="https://img.shields.io/badge/GitHub-Bhupendrakumar20-161b22?style=flat-square&logo=github&logoColor=f0f6fc" alt="GitHub" />
-  </a>
+  <a href="mailto:errorbhupendra481@gmail.com"><img src="https://img.shields.io/badge/Email-errorbhupendra481%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://github.com/Bhupendrakumar20"><img src="https://img.shields.io/badge/GitHub-Bhupendrakumar20-161b22?style=flat-square&logo=github&logoColor=f0f6fc" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=Bhupendrakumar20&label=Profile+views&color=38bdf8&style=flat-square" alt="Profile views" />
 </p>
 
@@ -96,11 +92,9 @@ I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **Ind
 
 #### Other Notable Builds
 
-- **LocalCraft Connect** — AI-powered marketplace connecting local artisans with their community (`Next.js`, `TypeScript`, `Firebase`, `Genkit`). [Repo](https://github.com/Bhupendrakumar20/LocalCraft_new)
-- **Room Allocation System** — Flask web app automating hostel room allocation by gender & capacity constraints with CSV export. [Repo](https://github.com/Bhupendrakumar20/room_allocations)
-- **VistaVoyage** — AI-powered travel & tourism marketplace unifying accommodation, transport, vendors, and Razorpay payments. *(Private)*
-- **Face Recognition Secure Authentication** — Biometric auth pipeline with CNN face recognition, liveness detection, speech recognition, and Django. *(Private)*
-- **Soil Classification** — Deep learning image classification pipeline using EfficientNet and DenseNet. *(Private)*
+- **LocalCraft Connect** — AI-powered marketplace connecting local artisans with their community (`Next.js`, `TypeScript`, `Firebase`, `Genkit`).
+- **VistaVoyage** — AI-powered travel & tourism marketplace unifying accommodation, transport, vendors, and Razorpay payments.
+- **Face Recognition Secure Authentication** — Biometric auth pipeline with CNN face recognition, liveness detection, speech recognition, and Django.
 
 ---
 
