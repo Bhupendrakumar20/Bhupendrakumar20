@@ -85,24 +85,22 @@ I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **Ind
 
 ### Featured Projects
 
-#### Public Repositories
-
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :---: |
-| **Text Writer Studio** | AI-powered handwriting synthesis & style transfer engine that renders prose and math from small handwriting samples (auto-selects One-DM on GPU or HWT on CPU), with OCR/CV pipeline. | `Python` `PyTorch/CV` `FastAPI` `Jupyter` | [Repo](https://github.com/Bhupendrakumar20/Text_Writer) |
-| **LocalCraft Connect** | Artisan-to-community marketplace connecting local creators with buyers, powered by AI workflows and Firebase authentication/data. | `Next.js` `TypeScript` `Firebase` `Genkit` `Tailwind` | [Repo](https://github.com/Bhupendrakumar20/LocalCraft_new) |
-| **AI Interview Socket Server** | Real-time Socket.io backend powering collaborative DSA interview rooms with WebSocket + Vercel-compatible HTTP polling fallback. | `Node.js` `Express` `Socket.io` `Firebase Admin` | [Repo](https://github.com/Bhupendrakumar20/socket-server-vercel) |
-| **Room Allocation System** | Web application automating hostel room allocation based on group gender constraints and room capacity, with CSV upload and downloadable reports. | `Python` `Flask` `HTML/CSS` `CSV` | [Repo](https://github.com/Bhupendrakumar20/room_allocations) |
-| **Institutional Web Frontend** | Frontend development & contributions for an official university website. | `React.js` `JavaScript` `Tailwind CSS` | [Repo](https://github.com/Bhupendrakumar20/IIIT-Surat-Web-Frontend) |
-| **QuixBugs Refactoring** | Program repair and debugging benchmark exploration in Python based on the Quixey Challenge. | `Python` `Testing` `Debugging` | [Repo](https://github.com/Bhupendrakumar20/Code-Refactoring-QuixBugs) |
+| **AI Interview *(Prepbeam)*** | AI-powered interview prep, coding assessment & recruitment platform with WebRTC video, Socket.io real-time rooms, and sandboxed code execution. | `Next.js` `Node.js` `Socket.io` `WebRTC` | [Socket Server](https://github.com/Bhupendrakumar20/socket-server-vercel) |
+| **Text Writer Studio** | AI-powered handwriting synthesis & style transfer engine that renders prose and math from small samples (auto-selects One-DM on GPU or HWT on CPU). | `Python` `PyTorch/CV` `FastAPI` `Jupyter` | [Repo](https://github.com/Bhupendrakumar20/Text_Writer) |
+| **Exam Hall Cheating Detection** | Real-time AI exam monitoring system using webcam feeds, YOLOv8, and MediaPipe Face Mesh head-pose estimation with WebSocket alerts to a live dashboard. | `Python` `FastAPI` `OpenCV` `YOLOv8` `React` `TS` | [Repo](https://github.com/Bhupendrakumar20/ExamhallCheatingdetection) |
+| **Expense Manager** | Full-stack personal expense tracking and budgeting application for managing daily transactions, categories, and spending insights. | `Full Stack` `Databases` `REST APIs` | *Private* |
+| **TNP Platform** | Training & Placement portal for IIIT Surat streamlining student profiles, job drives, announcements, and recruiter workflows. | `Full Stack` `Auth` `Database` | *Private / Team* |
+| **IIIT Surat Website** | Frontend development & contributions for the official Indian Institute of Information Technology, Surat website. | `React.js` `JavaScript` `Tailwind CSS` | [Repo](https://github.com/Bhupendrakumar20/IIIT-Surat-Web-Frontend) |
 
-#### Additional Flagship Builds *(Private / Team / External)*
+#### Other Notable Builds
 
-- **Prepbeam** — AI-powered interview preparation, coding assessment, and recruitment platform combining WebRTC video interviews, Socket.io collaboration, sandboxed code execution, and AI feedback.
-- **VistaVoyage** — AI-powered travel & tourism marketplace unifying accommodation, transport, vendor management, recommendations, and Razorpay payments.
-- **Campus Placement Portal** — Institutional placement management platform streamlining student and recruiter workflows.
-- **Face Recognition Secure Authentication** — Biometric authentication pipeline combining CNN face recognition, liveness detection, speech recognition, and Django.
-- **Soil Classification** — Deep learning image classification pipeline using EfficientNet and DenseNet architectures on a Kaggle dataset.
+- **LocalCraft Connect** — AI-powered marketplace connecting local artisans with their community (`Next.js`, `TypeScript`, `Firebase`, `Genkit`). [Repo](https://github.com/Bhupendrakumar20/LocalCraft_new)
+- **Room Allocation System** — Flask web app automating hostel room allocation by gender & capacity constraints with CSV export. [Repo](https://github.com/Bhupendrakumar20/room_allocations)
+- **VistaVoyage** — AI-powered travel & tourism marketplace unifying accommodation, transport, vendors, and Razorpay payments. *(Private)*
+- **Face Recognition Secure Authentication** — Biometric auth pipeline with CNN face recognition, liveness detection, speech recognition, and Django. *(Private)*
+- **Soil Classification** — Deep learning image classification pipeline using EfficientNet and DenseNet. *(Private)*
 
 ---
 
