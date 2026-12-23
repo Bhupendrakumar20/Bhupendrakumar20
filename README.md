@@ -124,8 +124,6 @@ I'm **Bhupendra Kumar**, a Computer Science & Engineering undergraduate at **Ind
 
 - **3× Hackathon Winner** across competitive engineering challenges
 - **35+ Open Source Pull Requests** merged/submitted across **15+ repositories**
-- **Top 500 / 11,500 participants** at Techfest, IIT Bombay
-- **International Conference Web Team Head**
 - Recognized for contributions to an **Official University Website** and **Campus Placement Portal**
 - Earned certifications in **AI/ML** and **open-source contribution programs**
 
